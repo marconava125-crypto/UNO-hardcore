@@ -1,0 +1,8 @@
+{
+  "name": "Remix UNO Godínez - Edición Colegas de Trabajo",
+  "description": "Juego multijugador online de UNO con cadenas de +2/+4 acumulables, carta mítica de +16, burlas \u0027¡Come perro!\u0027, \u0027¡No llenas perrita!\u0027 y \u0027¡QUE GOLOSA!\u0027, torneo a 3 victorias y revueltas limitadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
